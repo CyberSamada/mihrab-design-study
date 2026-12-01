@@ -1,0 +1,14 @@
+ID,Description,Qty,Width_mm,Height_or_depth_mm,Thickness_mm,Finish,Profile_or_basis,Material,Finish_description,Alternative_thickness_mm
+B-L,"Blue face, lower left",1,800,2550,18,P1,One provisional Ø100 sconce opening and Ø12 arch cable feed.,MDF,P.1 Van Deusen Blue HC-156,
+B-R,"Blue face, lower right",1,800,2550,18,P1,One provisional Ø100 sconce opening and Ø12 arch cable feed.,MDF,P.1 Van Deusen Blue HC-156,
+B-H,"Blue face, upper header",1,1740,950,18,P1,940 × 270 through-opening for the recessed inscription plaque.,MDF,P.1 Van Deusen Blue HC-156,
+F-L,"Laser fret, lower left",1,670,2500,6,P2,One connected laser-cut E1 fret. Follow the full-size CAD for finished outlines and individual openings.,MDF,P.2 Rustic Brick 2091-20,
+F-R,"Laser fret, lower right",1,670,2500,6,P2,One connected laser-cut E1 fret. Follow the full-size CAD for finished outlines and individual openings.,MDF,P.2 Rustic Brick 2091-20,
+F-H,"Laser fret, upper header",1,1710,950,6,P2,One connected laser-cut E1 fret. Follow the full-size CAD for finished outlines and individual openings.,MDF,P.2 Rustic Brick 2091-20,
+A-1,Removable halo arch,1,1050,2680,18,ACC,Flat 18 mm MDF. Surface-mount both LED channels to the back. Set rear face 24 mm clear of blue.,MDF,"Two-tone gold, dark crown emblem",
+P-1,Recessed inscription plaque,1,930,260,12,PLQ,Mount 4 mm behind blue face with 5 mm shadow joint. Recess dark lettering 2 mm to approved vector artwork.,MDF,Ivory with dark engraved lettering,
+N-S,Bendable MDF niche skin,1,1180,2610,6,P1,Oversize developed blank. Bend to R550 inside and trim to the two jamb ends.,Bendable MDF,P.1 Van Deusen Blue HC-156,
+N-C,Niche top cap,1,980,290,18,P1,Rounded rough blank. Trim to the cap profile in the DXF.,MDF,P.1 Van Deusen Blue HC-156,
+R-B,Concealed curved former,1,1050,330,18,RAW,"Cut two alike across R-B and R-M from 18 mm MDF. Concentric R556 / R596 mm arcs, 40 mm radial width. Use the full-size former template.",MDF,Concealed MDF,
+R-M,Concealed curved former,1,1050,330,18,RAW,"Cut two alike across R-B and R-M from 18 mm MDF. Concentric R556 / R596 mm arcs, 40 mm radial width. Use the full-size former template.",MDF,Concealed MDF,
+S-1,Optional vertical niche slat,19,40,2610,12,P1,Square or chamfered: 12 mm stock. Half-round: 20 mm stock. Choose one set of 19 on 60 mm arc centres.,MDF,P.1 Van Deusen Blue HC-156,20 for R20 half-round
